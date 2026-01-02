@@ -1,0 +1,34 @@
+ALTER TABLE tbAluno
+ADD COLUMN AvaliacaoVulnerabilidadeIA LONGTEXT NULL;
+
+
+
+
+DROP TABLE IF EXISTS `inscritosevento`;
+DROP TABLE IF EXISTS `tbalerta`;
+DROP TABLE IF EXISTS `tbap_respostas`;
+DROP TABLE IF EXISTS `tbap_perguntas`;
+DROP TABLE IF EXISTS `tbap_opcoesresposta`;
+DROP TABLE IF EXISTS `tbap_temas`;
+DROP TABLE IF EXISTS `tbchamada`;
+DROP TABLE IF EXISTS `tbconfig`;
+DROP TABLE IF EXISTS `tbinteresse`;
+DROP TABLE IF EXISTS `tblognotificatarefa`;
+DROP TABLE IF EXISTS `tbmatricula`;
+DROP TABLE IF EXISTS `tbnota`;
+DROP TABLE IF EXISTS `tbnotificacao`;
+DROP TABLE IF EXISTS `tbpaginas`;
+DROP TABLE IF EXISTS `tbpermissaopagina`;
+DROP TABLE IF EXISTS `tbprojeto`;
+DROP TABLE IF EXISTS `tbreduzfoto`;
+DROP TABLE IF EXISTS `tbtarefa`;
+DROP TABLE IF EXISTS `tbturma`;
+DROP TABLE IF EXISTS `tbcurso`;
+DROP TABLE IF EXISTS `tbaluno`;
+DROP TABLE IF EXISTS `tbpdf_assinado`;
+DROP TABLE IF EXISTS `tbuser`;
+DROP TABLE IF EXISTS `tbpermissaohorario`;
+DROP TABLE IF EXISTS `tbpermissao`;
+DROP TABLE IF EXISTS `tbbackupconfig`;
+DROP VIEW IF EXISTS `vwpermissaousuario`;
+DROP VIEW IF EXISTS `vwfaixaetaria`;

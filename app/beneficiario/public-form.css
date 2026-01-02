@@ -1,0 +1,94 @@
+/* ======== Fonte e Fundo ======== */
+body {
+    background: #f2f6fc;
+    font-family: "Inter", "Poppins", "Segoe UI", sans-serif;
+    color: #333;
+}
+
+/* ======== Card do Form ======== */
+.form-wrapper {
+    max-width: 1050px;
+    margin: 50px auto;
+    padding: 0 15px;
+}
+
+.form-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5e9f2;
+}
+
+/* ======== Título ======== */
+.form-title {
+    font-size: 26px;
+    font-weight: 600;
+    text-align: center;
+    color: #2b3a67;
+    margin-bottom: 25px;
+}
+
+/* ======== Labels ======== */
+label {
+    font-weight: 600;
+    color: #374151;
+    font-size: 0.95rem;
+}
+
+/* ======== Inputs ======== */
+.form-control,
+.form-select {
+    border-radius: 8px;
+    border: 1px solid #cfd6e1;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, .25);
+}
+
+/* ===== Checkbox container ===== */
+.checkbox-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 22px;
+    justify-content: center;
+    padding-top: 15px;
+}
+
+.checkbox-item label {
+    font-weight: 500;
+}
+
+/* ===== Botão ===== */
+.btn-primary {
+    background-color: #0d6efd;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: .2s;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #0a58ca;
+}
+
+/* ===== Espaçamento de sessões ===== */
+.section-title {
+    font-weight: 600;
+    margin-bottom: 12px;
+    margin-top: 10px;
+    font-size: 1.05rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .form-card {
+        padding: 20px;
+    }
+}
